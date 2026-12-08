@@ -1,0 +1,46 @@
+---
+title: "When should a WhatsApp bot hand a conversation over to a person?"
+description: "Four signs a WhatsApp chat needs a human and what to send your team so customers can pick up where they left off."
+date: 2026-12-01
+icon: whatsapp
+tags: [whatsapp, automation, customer-support, ai]
+published: true
+---
+
+A customer says they've paid and sends their payment reference, but the system can't find the transaction. The bot can ask for a missing detail, such as the payment date. If it already has everything and the payment still doesn't show up, the team needs to look into it. Asking for the same screenshot again only makes the customer wait longer.
+
+If you handle orders on WhatsApp, start with four rules for when your team should take over.
+
+## Four signs it's time to hand over the chat
+
+| Signal | What the bot does |
+| --- | --- |
+| The customer asks to speak to someone | Hand over the chat right away. Phrases like “can I talk to someone?” count even if the customer never taps a button. |
+| The order details don't match | Send the case to the team with the specific reason. For example, the amount received differs from the order total. |
+| The customer asks for an exception | Route it to the team that can decide on a refund, a change of address after dispatch, or a complaint. |
+| The bot still doesn't understand after one focused question | Pass along the original message and what the bot already asked. The team can pick up from the customer's explanation. |
+
+If the system can confirm the order status or find a matching payment, the bot can answer in the same chat. Base your rules on what the system can verify and which decisions your team can make.
+
+## What the person taking over should receive
+
+An alert that just says “customer needs help” makes someone open the chat and reconstruct the whole exchange. For a payment awaiting review, the internal alert can include:
+
+- The reason for review and the order number.
+- The reference and amount the customer provided, if needed to verify the payment.
+- What the system checked and what it found.
+- A link to the chat and the team responsible for taking over.
+
+In the chat, a short message is enough: “I'll send your payment for review. We have the reference and will reply here.” Outside business hours, tell the customer when the team will be back. Once someone takes over, pause bot replies so the customer gets one answer at a time.
+
+## How this works in a real business
+
+At [NQLN](/en/notes/bot-whatsapp-7-horas-a-2-minutos), the time to first response dropped from 7 hours to 2 minutes. The bot looks for the payment at the bank and sends cases for review if it can't find the transaction. The customer can get a quick first response even when their case takes longer to resolve.
+
+In [another payment automation project](/en/notes/validar-pago-movil-automaticamente), customers send a screenshot over WhatsApp. The system extracts the details and sends the case to an internal group if something doesn't match. The same rule applies in both workflows: when the system can't verify a payment, someone on the team reviews the reason.
+
+## Where to start
+
+Look through last week's chats and group them by reason. Pick one recurring question the bot can answer with your business data and one exception your team already handles manually. Decide who gets that exception and what they need to know. Then track how long it takes someone to take over and how often customers have to explain their issue again.
+
+If you take orders over WhatsApp and want to automate recurring questions, [message me on WhatsApp](https://wa.me/584149409930) and tell me which kinds of conversations usually need your team to step in.
