@@ -1,0 +1,42 @@
+---
+title: "How to decide which business processes to automate first"
+description: "Compare recurring tasks by frequency, hours spent, and the cost of mistakes. Use an inventory example to choose your first automation."
+date: 2026-12-08
+icon: ai
+tags: [automation, business, operations, ai]
+published: true
+---
+
+Every Friday, someone exports sales data, copies it into a spreadsheet, and checks which products are running low. Meanwhile, someone else re-enters orders that are already in the sales system. Both tasks can be automated. Which one should you tackle first?
+
+For a week, ask your team to write down the tasks they repeat and the mistakes they have to fix. Then compare the tasks using three criteria.
+
+## 1. Measure how much work repeats
+
+Record how many times each task happens and how many minutes it takes. Multiply those numbers and divide by 60 to estimate the hours per week. If volume varies a lot, track a typical week and a busy one.
+
+| Task | Weekly frequency | Time per task | Weekly work |
+| --- | --- | --- | --- |
+| Copy store orders into the shipping system | 50 orders | 4 minutes | 3 h 20 min |
+| Prepare an inventory report | 1 report | 90 minutes | 1 h 30 min |
+| Review invoices with discrepancies | 6 invoices | 15 minutes | 1 h 30 min |
+
+These numbers are illustrative. The last column shows the work as it stands today. To estimate the time you'd get back, subtract the time the team would still spend handling exceptions and maintaining the automation.
+
+## 2. Work out what mistakes cost
+
+Ask your team what happened the last time the task went wrong. A late report might wait an hour. A missed order can leave a customer without a delivery. A duplicate invoice can lead to an incorrect charge. Write down how long the mistake takes to fix and what gets held up in the meantime.
+
+For example, if orders already have unique IDs and both systems can exchange data, I'd start with shipping. It takes the most time in the table, and a copying error can affect delivery. If you lack access to the shipping system, start with the report while you arrange access.
+
+## 3. Check that you can explain the rule
+
+Before building anything, look at a few recent cases and describe the input, what should happen, and which exceptions need review. An initial rule for orders could be that each paid order creates exactly one shipping record. If the address is missing, the system leaves the order pending and alerts the team.
+
+When the information is already in structured fields, you can implement that rule in code. AI can help when data arrives in varying formats, such as scanned invoices. It can extract the amount from an image and let the system compare it with the purchase order. Discrepancies go to review. You can see the same principle in [this payment validation example](/en/notes/validar-pago-movil-automaticamente).
+
+## Test one part of the process
+
+For shipping, start with one sales channel and compare paid orders with the records created over a week. Count duplicate and missing orders, and track the time your team spent on exceptions. Use those results to decide whether to expand to other channels.
+
+If you have a recurring task in mind, [message me on WhatsApp](https://wa.me/584149409930). Tell me what your team does today, how often they do it, and where errors tend to happen. We can use that to identify a first process to automate.
