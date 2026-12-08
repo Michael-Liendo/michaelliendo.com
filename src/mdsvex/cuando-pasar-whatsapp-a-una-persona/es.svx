@@ -1,0 +1,46 @@
+---
+title: "Cuándo un bot de WhatsApp debe pasarle la conversación a una persona"
+description: "Cuatro señales para derivar un chat de WhatsApp a tu equipo y qué datos pasarle para que el cliente no tenga que repetir su caso."
+date: 2026-12-01
+icon: whatsapp
+tags: [whatsapp, automatizacion, atencion-al-cliente, ia]
+published: true
+---
+
+El cliente dice «ya pagué», manda la referencia y el sistema no encuentra el movimiento. El bot puede pedir un dato que falte, como la fecha. Si ya tiene todo y el pago sigue sin aparecer, el equipo necesita revisar el caso. Pedir la misma captura otra vez solo alarga la espera.
+
+Si atiendes pedidos por WhatsApp, puedes empezar con cuatro reglas para decidir cuándo tu equipo debe tomar el chat.
+
+## Cuatro señales para pasar la conversación
+
+| Señal | Qué hace el bot |
+| --- | --- |
+| El cliente pide hablar con alguien | Deriva directamente. Frases como «pásame con un asesor» cuentan aunque el cliente no use un botón. |
+| Los datos del pedido no cuadran | Pasa el caso al equipo con el motivo concreto. Por ejemplo, el monto recibido difiere del total del pedido. |
+| El cliente pide una excepción | Enruta al equipo que puede decidir sobre un reembolso, un cambio de dirección después del despacho o un reclamo. |
+| El bot sigue sin entender después de una pregunta concreta | Pasa el mensaje original y lo que ya preguntó. Si el cliente ya explicó su caso, el equipo puede retomar desde ahí. |
+
+Si el sistema confirma el estado del pedido o encuentra un pago que coincide, el bot puede resolver la consulta en el mismo chat. Define las reglas según lo que el sistema puede verificar y las decisiones que tu equipo está autorizado a tomar.
+
+## Qué recibe la persona que toma el chat
+
+Una alerta que solo dice «cliente necesita ayuda» obliga a abrir la conversación y reconstruir todo. Para un pago pendiente, el aviso interno puede incluir:
+
+- El motivo de la revisión y el número de pedido.
+- La referencia y el monto que indicó el cliente, si hacen falta para verificar el pago.
+- Qué consulta hizo el sistema y qué resultado devolvió.
+- El enlace al chat y el equipo responsable de retomarlo.
+
+En el chat, basta con un mensaje como «Voy a pasar tu pago a revisión. Ya tenemos la referencia y te respondemos por aquí». Si están fuera de horario, indica cuándo vuelve el equipo. En cuanto alguien tome la conversación, pausa las respuestas del bot para evitar mensajes cruzados.
+
+## Cómo se ve en un negocio real
+
+En [NQLN](/notes/bot-whatsapp-7-horas-a-2-minutos), el tiempo de primera respuesta bajó de 7 horas a 2 minutos. El bot busca el pago en el banco y envía a revisión los casos en los que no encuentra el movimiento. La primera respuesta puede llegar rápido aunque resolver un caso particular requiera más tiempo.
+
+En [otro proyecto de automatización de pagos](/notes/validar-pago-movil-automaticamente), el cliente manda una captura por WhatsApp. El sistema extrae los datos y, si algo no cuadra, manda el caso a un grupo interno para que alguien lo revise. La regla es la misma con ambos flujos: si el sistema no puede comprobar el pago, alguien del equipo revisa el motivo.
+
+## Por dónde empezar
+
+Revisa los chats de la última semana y agrúpalos por motivo. Escoge una consulta repetitiva que el bot pueda resolver con datos del negocio y una excepción que tu equipo ya resuelva a mano. Define quién recibe esa excepción y qué información necesita. Después mide cuánto tarda una persona en tomar el caso y cuántos clientes tuvieron que volver a explicar el problema.
+
+Si ya atiendes pedidos por WhatsApp y quieres automatizar las consultas repetitivas, [escríbeme por WhatsApp](https://wa.me/584149409930) y cuéntame en qué tipo de conversación suele tener que intervenir tu equipo.
