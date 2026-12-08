@@ -1,0 +1,42 @@
+---
+title: "Cómo saber qué procesos automatizar primero en tu negocio"
+description: "Compara tus tareas por frecuencia, horas de trabajo y costo de los errores. Usa un ejemplo de inventario para elegir tu primera automatización."
+date: 2026-12-08
+icon: ai
+tags: [automatizacion, negocios, operaciones, ia]
+published: true
+---
+
+Cada viernes alguien exporta las ventas, copia los datos en un Excel y revisa qué productos están por agotarse. Al mismo tiempo, otra persona vuelve a cargar pedidos que ya existen en el sistema de ventas. Las dos tareas se pueden automatizar. ¿Por cuál conviene empezar?
+
+Durante una semana, pídele a tu equipo que anote las tareas que repite y los errores que tuvo que corregir. Con esa lista puedes tomar una decisión con tres datos.
+
+## 1. Mide cuánto trabajo se repite
+
+Anota cuántas veces se hace cada tarea y cuántos minutos toma cada vez. Multiplica ambos números y divide entre 60 para estimar las horas semanales. Si el volumen cambia mucho, toma una semana normal y otra de mayor movimiento.
+
+| Tarea | Frecuencia semanal | Tiempo por vez | Trabajo semanal |
+| --- | --- | --- | --- |
+| Copiar pedidos de la tienda al sistema de despacho | 50 pedidos | 4 minutos | 3 h 20 min |
+| Preparar un reporte de inventario | 1 reporte | 90 minutos | 1 h 30 min |
+| Revisar facturas con diferencias | 6 facturas | 15 minutos | 1 h 30 min |
+
+Los números son ilustrativos. Las horas de la última columna son el trabajo actual. Para estimar cuánto recuperarías, descuenta el tiempo que el equipo seguiría dedicando a revisar excepciones y mantener la automatización.
+
+## 2. Ponle un costo a los errores
+
+Pregúntale al equipo qué pasó la última vez que la tarea salió mal. Un reporte que llegó tarde puede esperar una hora. Un pedido omitido puede dejar a un cliente sin entrega. Una factura duplicada puede generar un cobro incorrecto. Anota el tiempo que toma corregir el error y qué se retrasa mientras tanto.
+
+Por ejemplo, si los pedidos ya tienen un identificador único y los dos sistemas pueden intercambiar datos, empezaría por el despacho. Es la tarea con más horas en la tabla y una copia fallida afecta la entrega. Si falta acceso al sistema de despacho, empezaría por el reporte mientras se resuelve ese acceso.
+
+## 3. Comprueba que puedes explicar la regla
+
+Antes de desarrollar, toma varios casos recientes y describe qué dato entra, qué debería pasar y qué excepción necesita revisión. Para los pedidos, una regla inicial sería: cada pedido pagado crea un solo registro de despacho. Si falta la dirección, el sistema lo deja pendiente y avisa al equipo.
+
+Cuando la información ya está en campos estructurados, esa regla se puede implementar en código. La IA puede ayudar cuando los datos llegan en un formato variable, como una factura escaneada. Puede extraer el monto de la imagen y dejar que el sistema lo compare con el de la orden de compra. Las diferencias pasan a revisión. Ese mismo principio aparece en [este caso de validación de pagos](/notes/validar-pago-movil-automaticamente).
+
+## Prueba con un tramo del proceso
+
+En el ejemplo de despacho, empieza con un canal de venta y compara durante una semana los pedidos pagados con los registros creados. Cuenta los duplicados, los pedidos faltantes y el tiempo que el equipo dedicó a las excepciones. Con esos datos puedes decidir si amplías la automatización al resto de los canales.
+
+Si tienes una tarea repetitiva en mente, [escríbeme por WhatsApp](https://wa.me/584149409930). Cuéntame qué hace hoy tu equipo, cuántas veces lo hace y dónde suelen aparecer errores. Con eso podemos identificar un primer proceso para automatizar.
